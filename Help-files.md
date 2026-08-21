@@ -29,7 +29,9 @@ Install the latest executable file to suit your operating system
 
 Rotorflight Docs Editor needs permissions to be able to interact with your Github account to read repositories and make Pull requests. 
 
-After the first successful Logon you will need to install the Github App to give these permissions.
+After the first successful Logon you will need to install the Github App to give these permissions. A banner will appear at the top of the page to prompt installation.
+
+<img width="1301" height="161" alt="image" src="https://github.com/user-attachments/assets/1f3b3537-b7fd-45ed-bb42-f059b25b3505" />
 
 1. Click on the **[Install or request the GitHub App](https://github.com/apps/rotorflight-doceditor/installations/new)** link
 
