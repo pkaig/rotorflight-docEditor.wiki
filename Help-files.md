@@ -35,7 +35,7 @@ After the first successful Logon you will need to install the Github App to give
 
 1. Click on the **[Install or request the GitHub App](https://github.com/apps/rotorflight-doceditor/installations/new)** link
 
-2. Install Rotorflight_docEditor. Select ***Only selected Repositories*** and choose your personal Rotorflight_docs Fork (create one if you have not already done so). https://github.com/***your User Name***/rotorflight-docs  
+2. Install Rotorflight_docEditor. Select ***Only selected Repositories*** and choose your personal Rotorflight_docs Fork (create one if you have not already done so). https://github.com/***your_User_Name***/rotorflight-docs  
    
 <img width="555" height="742" alt="image" src="https://github.com/user-attachments/assets/99a40622-33ef-46c0-8d3f-70ac0053e713" />
 
