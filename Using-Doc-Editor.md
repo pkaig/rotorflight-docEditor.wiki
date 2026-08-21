@@ -6,7 +6,7 @@ A workspace is for a particular section of work you wish to do. Maybe an update 
 
 <img width="1149" height="698" alt="image" src="https://github.com/user-attachments/assets/deebef91-d241-47e4-8f84-4afb802f3420" />
 
-## Edit a documant
+## Edit a document
 
 * Clicking on the new workspace will show the document tree 
 
