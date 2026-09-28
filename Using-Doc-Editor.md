@@ -48,17 +48,12 @@ Click on the + next to any folder. This will open the New Page modal.
 
 <img width="1118" height="431" alt="image" src="https://github.com/user-attachments/assets/81d4abef-3ccd-4585-87c0-568519549a4b" />
 
-## Adding images
+## Using the control toolbar
 
-Clicking on the + next to an 'img' directory will open the add image feature. Either copy and paste directly into the window or upload a file. 
+On the top of the Preview panel there is a WYSIWYG (what you see is what you get) style control box. Through this control you can add, modify and move Images, Admonitions, Tables or Tab controls. 
 
-<img width="1142" height="427" alt="image" src="https://github.com/user-attachments/assets/572371de-9d82-40d1-9f5e-3b651f08519b" />
-
-## Updating images
-
-Navigate to the folder containing the image. Click on the one you wish to update. Use the update image button on the Preview window to enter the new image. 
-
-<img width="1753" height="647" alt="image" src="https://github.com/user-attachments/assets/a75f024f-495f-4f1f-ba9b-e8e8f2a41cc4" />
+<img width="970" height="875" alt="image" src="https://github.com/user-attachments/assets/d0ec5d6c-5430-4687-83f8-2e86331f4a58" />
+ 
 
     
 
