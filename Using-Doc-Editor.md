@@ -36,11 +36,11 @@ When you have completed your changes push the **Create PR** button and enter a d
 
 <img width="451" height="315" alt="image" src="https://github.com/user-attachments/assets/eda5aada-12bd-440e-a3e8-02cca0a78d14" />
 
-## Viewing current Pull requests and updates
+## Viewing current Pull requests and updates 
+
+The View PR button will open a panel to show the current PRs that have been submitted to the site.  
 
 <img width="1433" height="430" alt="image" src="https://github.com/user-attachments/assets/48c72e97-915b-4661-8773-4ead77f81f9f" />
-
-The View PR button will open a panel to show the current PR to the site. The
 
 ## Adding a document
 
