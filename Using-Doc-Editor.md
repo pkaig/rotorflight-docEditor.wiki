@@ -14,7 +14,7 @@ A workspace is for a particular section of work you wish to do. Maybe an update 
  
 * Navigate to the document you wish to change. And click to load. The editor and Preview will now display 
 
-<img width="1902" height="985" alt="image" src="https://github.com/user-attachments/assets/44b3474d-772a-4658-833a-44417e4aa437" />
+<img width="1900" height="788" alt="image" src="https://github.com/user-attachments/assets/1986a9d2-c32d-4aa2-bdd7-4e4a9fe80db6" />
 
 * Make changes in the editor and they will be shown in the Preview. 
 
@@ -50,7 +50,7 @@ Click on the + next to any folder. This will open the New Page modal.
 
 On the top of the Preview panel there is a WYSIWYG (what you see is what you get) style control box. Through this control you can add, modify and move Images, Admonitions, Tables or Tab controls. 
 
-<img width="970" height="875" alt="image" src="https://github.com/user-attachments/assets/d0ec5d6c-5430-4687-83f8-2e86331f4a58" />
+<img width="969" height="875" alt="image" src="https://github.com/user-attachments/assets/28a494bb-d754-41dc-a442-e1cddb67e40d" />
  
 
     
