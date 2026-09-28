@@ -14,11 +14,9 @@ A workspace is for a particular section of work you wish to do. Maybe an update 
  
 * Navigate to the document you wish to change. And click to load. The editor and Preview will now display 
 
-<img width="1249" height="217" alt="image" src="https://github.com/user-attachments/assets/c0088738-d800-4e4a-bb95-d9fafb562b69" />
+<img width="1902" height="985" alt="image" src="https://github.com/user-attachments/assets/44b3474d-772a-4658-833a-44417e4aa437" />
 
 * Make changes in the editor and they will be shown in the Preview. 
-
-<img width="456" height="309" alt="image" src="https://github.com/user-attachments/assets/44e342d2-fdc3-4c70-b671-653134c0eeaa" />
 
 ## Changes Panel
 
