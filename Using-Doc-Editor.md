@@ -32,9 +32,15 @@ The actual parts that have currently been changed can be viewed with the **Show 
 
 ## Creating a Pull Request (send to the Rotorflight Repository)
 
-When you have completed your changes push the **Create PR** button and enter a description. Updates can be made to this PR until the change is merged into the website.
+When you have completed your changes push the **Create PR** button and enter a description. Updates can be made to this PR until the change is merged into the website. The PR can be set as Draft if the user would like to continue working on the page but would like to indicate to others that they are doing work so work does not overlap.
 
 <img width="451" height="315" alt="image" src="https://github.com/user-attachments/assets/eda5aada-12bd-440e-a3e8-02cca0a78d14" />
+
+## Viewing current Pull requests and updates
+
+<img width="1433" height="430" alt="image" src="https://github.com/user-attachments/assets/48c72e97-915b-4661-8773-4ead77f81f9f" />
+
+The View PR button will open a panel to show the current PR to the site. The
 
 ## Adding a document
 
